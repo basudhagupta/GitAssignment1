@@ -1,0 +1,31 @@
+Assignment 1: Initialize a new Git repository in a directory of your choice. Add a simple text file to the repository and make the first commit.
+
+
+
+
+E:\Assignments>git init
+(Initialize Git)
+
+
+
+E:\Assignments>git add .
+(Add file to Git)
+
+
+
+E:\Assignments>git commit -m "My first commit"
+(Commit file)
+
+
+
+E:\Assignments>git remote add origin https://github.com/basudhagupta/GitAssignment1.git
+(Connect Local Repo to GitHub)
+
+
+
+E:\Assignments>git push origin master
+(push file to GitHub repository)
+
+
+
+
